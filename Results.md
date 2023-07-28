@@ -1,5 +1,3 @@
-# Welcome to the Chess-Challenge-OP-AT wiki!
-
 # Version Results
 ## Vs EvilBot
 | Version    | Wins   | Draws  | Losses |
